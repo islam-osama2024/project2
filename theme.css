@@ -697,3 +697,61 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 .list-group-item-action.active {
     border-color: rgba(255, 255, 255, .08) !important;
 }
+
+/* footer: his name, role and year, in the same micro-caps language */
+
+.footer-name { margin-bottom: 8px; }
+
+.footer-role {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: rgba(246, 244, 255, .55);
+    margin: 0 0 14px;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 18px;
+    flex-wrap: wrap;
+    padding: 16px 24px;
+    border-top: 1px solid rgba(255, 255, 255, .1);
+}
+
+.footer-copy {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: rgba(246, 244, 255, .62);
+}
+
+.footer-bottom a {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent) !important;
+    text-decoration: none;
+    background-image: linear-gradient(var(--accent), var(--accent));
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 1.5px;
+    transition: background-size .28s cubic-bezier(.22, 1, .36, 1), color .2s ease;
+}
+
+.footer-bottom a:hover {
+    color: #fff !important;
+    background-size: 100% 1.5px;
+}
+
+@media (max-width: 575px) {
+    .footer-bottom {
+        justify-content: center;
+        text-align: center;
+        padding: 16px 18px;
+    }
+}
