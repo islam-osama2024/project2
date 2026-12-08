@@ -7,11 +7,15 @@
     <link rel="stylesheet" href="main.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
     <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <title>Nouvill | Islam Osama</title>
 </head>
 <body id="top">
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
     <div class="container">
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
             <div class="container-fluid">
@@ -52,7 +56,7 @@
             <div class="row reveal">
                 <div class="col-lg-8">
                     <div class="jumbotron bg-light">
-                        <h1 class="display-4 text-warning">Nouvill</h1>
+                        <h1 class="display-4 text-warning"><span class="brand-gradient">Nouvill</span></h1>
                         <p class="lead">A practice build of a course catalogue: navbar, live search, category filter and responsive cards, made with Bootstrap 5.</p>
                         <hr class="my-4">
                         <p>Everything here is front-end practice: HTML, CSS, JavaScript and Bootstrap. The search box and the category list really work: type to filter the cards below, or pick a category.</p>
@@ -64,7 +68,17 @@
                                 <button class="btn btn-outline-warning" type="submit">Search</button>
                             </div>
                         </form>
-                    </div>
+                            <div class="hero-stats">
+                                <div class="stat"><b>6</b><span>courses</span></div>
+                                <div class="stat"><b>6</b><span>categories</span></div>
+                                <div class="stat"><b>3</b><span>sections</span></div>
+                            </div>
+                        <div class="hero-ctas">
+                            <a class="btn btn-warning" href="#courses">Browse courses
+                            </a>
+                            <a class="btn btn-outline-warning" href="#contact">Contact</a>
+                        </div>
+                        </div>
                 </div>
                 <div class="col-lg-4">
                     <div class="list-group" id="categories">
@@ -261,5 +275,5 @@
     </div>
     <script src="main.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button></body>
 </html>
