@@ -171,3 +171,6 @@
     });
   }
 })();
+
+/* ---------- scroll progress + back-to-top (design upgrade) ---------- */
+(function(){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;var bar=document.getElementById('scrollProgress');if(bar){var update=function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';};window.addEventListener('scroll',update,{passive:true});update();}var btn=document.getElementById('backToTop');if(btn){var toggle=function(){btn.classList.toggle('is-visible',window.pageYOffset>600);};window.addEventListener('scroll',toggle,{passive:true});toggle();btn.addEventListener('click',function(){if(reduce){window.scrollTo(0,0);}else{window.scrollTo({top:0,behavior:'smooth'});}});}})();
